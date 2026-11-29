@@ -1,5 +1,6 @@
 [
   { "query": "A股", "display_query": "A股" },
+  { "query": "国考难度", "display_query": "国考难度" },
   { "query": "92号汽油重返7元时代", "display_query": "92号汽油重返7元时代" },
   { "query": "后会友期", "display_query": "后会友期" },
   {
@@ -10,7 +11,6 @@
     "query": "知乎数据开放平台新玩法",
     "display_query": "知乎数据开放平台新玩法"
   },
-  { "query": "DeepSeek调整API定价", "display_query": "DeepSeek调整API定价" },
   { "query": "AI证明黎曼猜想", "display_query": "AI证明黎曼猜想" },
   {
     "query": "黄仁勋恢复英伟达总裁CEO职务",
@@ -21,6 +21,7 @@
     "query": "绿灯太快残疾男子跑不迭被撞身亡",
     "display_query": "绿灯太快残疾男子跑不迭被撞身亡"
   },
+  { "query": "DeepSeek调整API定价", "display_query": "DeepSeek调整API定价" },
   {
     "query": "山姆上架国航3970元四次卡",
     "display_query": "山姆上架国航3970元四次卡"
