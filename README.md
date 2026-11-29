@@ -15,7 +15,7 @@
 ## 今日热搜榜
 
 <!-- BEGIN -->
-<!-- 最后更新时间 Mon Nov 30 2026 01:13:43 GMT+0800 (China Standard Time) -->
+<!-- 最后更新时间 Mon Nov 30 2026 03:26:24 GMT+0800 (China Standard Time) -->
 
 1. [A股](https://www.zhihu.com/search?q=A股)
 1. [国考难度](https://www.zhihu.com/search?q=国考难度)
@@ -26,6 +26,7 @@
 1. [沈阳一商场保洁大叔凭高颜值出圈](https://www.zhihu.com/search?q=沈阳一商场保洁大叔凭高颜值出圈)
 1. [知乎数据开放平台新玩法](https://www.zhihu.com/search?q=知乎数据开放平台新玩法)
 1. [AI证明黎曼猜想](https://www.zhihu.com/search?q=AI证明黎曼猜想)
+1. [绿灯太快残疾男子跑不迭被撞身亡](https://www.zhihu.com/search?q=绿灯太快残疾男子跑不迭被撞身亡)
 1. [黄仁勋恢复英伟达总裁CEO职务](https://www.zhihu.com/search?q=黄仁勋恢复英伟达总裁CEO职务)
 
 <!-- END -->
