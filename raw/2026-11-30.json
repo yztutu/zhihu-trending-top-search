@@ -1,10 +1,7 @@
 [
-  { "query": "A股", "display_query": "A股" },
   { "query": "国考难度", "display_query": "国考难度" },
-  { "query": "92号汽油重返7元时代", "display_query": "92号汽油重返7元时代" },
   { "query": "开造啦！好奇岛", "display_query": "开造啦！好奇岛" },
   { "query": "好奇岛装扮游戏", "display_query": "好奇岛装扮游戏" },
-  { "query": "后会友期", "display_query": "后会友期" },
   {
     "query": "沈阳一商场保洁大叔凭高颜值出圈",
     "display_query": "沈阳一商场保洁大叔凭高颜值出圈"
@@ -18,6 +15,18 @@
     "query": "绿灯太快残疾男子跑不迭被撞身亡",
     "display_query": "绿灯太快残疾男子跑不迭被撞身亡"
   },
+  { "query": "2027国考", "display_query": "2027国考" },
+  {
+    "query": "沈阳最帅保洁大叔宣布辞职",
+    "display_query": "沈阳最帅保洁大叔宣布辞职"
+  },
+  {
+    "query": "Deepseek被曝隐私安全问题",
+    "display_query": "Deepseek被曝隐私安全问题"
+  },
+  { "query": "A股", "display_query": "A股" },
+  { "query": "92号汽油重返7元时代", "display_query": "92号汽油重返7元时代" },
+  { "query": "后会友期", "display_query": "后会友期" },
   {
     "query": "黄仁勋恢复英伟达总裁CEO职务",
     "display_query": "黄仁勋恢复英伟达总裁CEO职务"
