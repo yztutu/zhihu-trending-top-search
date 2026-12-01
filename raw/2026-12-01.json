@@ -1,5 +1,4 @@
 [
-  { "query": "湖人战胜灰熊", "display_query": "湖人战胜灰熊" },
   { "query": "国考难度", "display_query": "国考难度" },
   { "query": "泰柬冲突", "display_query": "泰柬冲突" },
   { "query": "知乎好奇岛装扮游戏", "display_query": "知乎好奇岛装扮游戏" },
@@ -17,5 +16,10 @@
   {
     "query": "女孩登山同一地点晕倒三次",
     "display_query": "女孩登山同一地点晕倒三次"
-  }
+  },
+  {
+    "query": "首个乙肝功能性治愈新药获批",
+    "display_query": "首个乙肝功能性治愈新药获批"
+  },
+  { "query": "湖人战胜灰熊", "display_query": "湖人战胜灰熊" }
 ]
