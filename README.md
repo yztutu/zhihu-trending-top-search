@@ -15,22 +15,18 @@
 ## 今日热搜榜
 
 <!-- BEGIN -->
-<!-- 最后更新时间 Tue Dec 01 2026 15:20:59 GMT+0800 (China Standard Time) -->
+<!-- 最后更新时间 Wed Dec 02 2026 05:35:25 GMT+0800 (China Standard Time) -->
 
-1. [深交所停止发布4个ETF实时指标](https://www.zhihu.com/search?q=深交所停止发布4个ETF实时指标)
-1. [女子超40岁被酒店拒绝入住](https://www.zhihu.com/search?q=女子超40岁被酒店拒绝入住)
-1. [知乎好奇岛装扮游戏](https://www.zhihu.com/search?q=知乎好奇岛装扮游戏)
-1. [知乎数据开放平台新玩法](https://www.zhihu.com/search?q=知乎数据开放平台新玩法)
-1. [AI证明黎曼猜想](https://www.zhihu.com/search?q=AI证明黎曼猜想)
-1. [黄仁勋恢复英伟达总裁CEO职务](https://www.zhihu.com/search?q=黄仁勋恢复英伟达总裁CEO职务)
-1. [黄仁勋复职原因](https://www.zhihu.com/search?q=黄仁勋复职原因)
-1. [女孩登山同一地点晕倒三次](https://www.zhihu.com/search?q=女孩登山同一地点晕倒三次)
-1. [首个乙肝功能性治愈新药获批](https://www.zhihu.com/search?q=首个乙肝功能性治愈新药获批)
-1. [奈雪创始人夫妇被传资不抵税](https://www.zhihu.com/search?q=奈雪创始人夫妇被传资不抵税)
 1. [国考难度](https://www.zhihu.com/search?q=国考难度)
 1. [泰柬冲突](https://www.zhihu.com/search?q=泰柬冲突)
+1. [知乎数据开放平台新玩法](https://www.zhihu.com/search?q=知乎数据开放平台新玩法)
+1. [AI证明黎曼猜想](https://www.zhihu.com/search?q=AI证明黎曼猜想)
+1. [知乎小屋装扮游戏](https://www.zhihu.com/search?q=知乎小屋装扮游戏)
+1. [黄仁勋恢复英伟达总裁CEO职务](https://www.zhihu.com/search?q=黄仁勋恢复英伟达总裁CEO职务)
+1. [黄仁勋复职原因](https://www.zhihu.com/search?q=黄仁勋复职原因)
 1. [2027国考](https://www.zhihu.com/search?q=2027国考)
-1. [湖人战胜灰熊](https://www.zhihu.com/search?q=湖人战胜灰熊)
+1. [胡兵称50岁后还长高了几厘米](https://www.zhihu.com/search?q=胡兵称50岁后还长高了几厘米)
+1. [178万卖房次日得知拆迁房主反悔](https://www.zhihu.com/search?q=178万卖房次日得知拆迁房主反悔)
 
 <!-- END -->
 
