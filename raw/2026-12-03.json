@@ -1,4 +1,35 @@
 [
+  {
+    "query": "美芯片管制致英伟达GPU积压",
+    "display_query": "美芯片管制致英伟达GPU积压"
+  },
+  {
+    "query": "黄仁勋恢复英伟达总裁CEO职务",
+    "display_query": "黄仁勋恢复英伟达总裁CEO职务"
+  },
+  { "query": "黄仁勋复职原因", "display_query": "黄仁勋复职原因" },
+  {
+    "query": "胡兵称50岁后还长高了几厘米",
+    "display_query": "胡兵称50岁后还长高了几厘米"
+  },
+  {
+    "query": "网友称避风塘用味精炸出来",
+    "display_query": "网友称避风塘用味精炸出来"
+  },
+  { "query": "全国多地将迎大回暖", "display_query": "全国多地将迎大回暖" },
+  {
+    "query": "王楚钦国乒唯一入围体坛榜样男选手",
+    "display_query": "王楚钦国乒唯一入围体坛榜样男选手"
+  },
+  {
+    "query": "张水华7周跑7场获6冠1亚",
+    "display_query": "张水华7周跑7场获6冠1亚"
+  },
+  { "query": "何洁称艺人赚钱并不多", "display_query": "何洁称艺人赚钱并不多" },
+  {
+    "query": "调研称大学生线上敢聊线下沉默",
+    "display_query": "调研称大学生线上敢聊线下沉默"
+  },
   { "query": "国考难度", "display_query": "国考难度" },
   { "query": "泰柬冲突", "display_query": "泰柬冲突" },
   {
@@ -6,16 +37,7 @@
     "display_query": "知乎数据开放平台新玩法"
   },
   { "query": "知乎小屋装扮游戏", "display_query": "知乎小屋装扮游戏" },
-  {
-    "query": "黄仁勋恢复英伟达总裁CEO职务",
-    "display_query": "黄仁勋恢复英伟达总裁CEO职务"
-  },
-  { "query": "黄仁勋复职原因", "display_query": "黄仁勋复职原因" },
   { "query": "2027国考", "display_query": "2027国考" },
-  {
-    "query": "网友称避风塘用味精炸出来",
-    "display_query": "网友称避风塘用味精炸出来"
-  },
   { "query": "2027国考行测", "display_query": "2027国考行测" },
   { "query": "国考图推好难", "display_query": "国考图推好难" }
 ]
