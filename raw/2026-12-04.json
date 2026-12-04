@@ -1,4 +1,35 @@
 [
+  { "query": "男篮连败换帅争议升温", "display_query": "男篮连败换帅争议升温" },
+  { "query": "人形机器兵首次亮相", "display_query": "人形机器兵首次亮相" },
+  {
+    "query": "黄仁勋恢复英伟达总裁CEO职务",
+    "display_query": "黄仁勋恢复英伟达总裁CEO职务"
+  },
+  { "query": "黄仁勋复职原因", "display_query": "黄仁勋复职原因" },
+  {
+    "query": "英伟达停止向东南亚出货",
+    "display_query": "英伟达停止向东南亚出货"
+  },
+  {
+    "query": "曝RSA被OpenAI与Anthropic攻破",
+    "display_query": "曝RSA被OpenAI与Anthropic攻破"
+  },
+  {
+    "query": "网传后会友期文吉儿镜头被删",
+    "display_query": "网传后会友期文吉儿镜头被删"
+  },
+  {
+    "query": "贵州四川多地不雅地名改名",
+    "display_query": "贵州四川多地不雅地名改名"
+  },
+  {
+    "query": "娃哈哈全国至少6家工厂停工",
+    "display_query": "娃哈哈全国至少6家工厂停工"
+  },
+  {
+    "query": "娃哈哈停产厂区空空荡荡",
+    "display_query": "娃哈哈停产厂区空空荡荡"
+  },
   { "query": "鱼在水里会口渴吗", "display_query": "鱼在水里会口渴吗" },
   { "query": "苹果 华为", "display_query": "苹果 华为" },
   {
@@ -7,21 +38,8 @@
   },
   { "query": "知乎小屋装扮游戏", "display_query": "知乎小屋装扮游戏" },
   {
-    "query": "黄仁勋恢复英伟达总裁CEO职务",
-    "display_query": "黄仁勋恢复英伟达总裁CEO职务"
-  },
-  { "query": "黄仁勋复职原因", "display_query": "黄仁勋复职原因" },
-  {
     "query": "胡兵称50岁后还长高了几厘米",
     "display_query": "胡兵称50岁后还长高了几厘米"
-  },
-  {
-    "query": "英伟达停止向东南亚出货",
-    "display_query": "英伟达停止向东南亚出货"
-  },
-  {
-    "query": "曝RSA被OpenAI与Anthropic攻破",
-    "display_query": "曝RSA被OpenAI与Anthropic攻破"
   },
   { "query": "全国多地将迎大回暖", "display_query": "全国多地将迎大回暖" }
 ]
