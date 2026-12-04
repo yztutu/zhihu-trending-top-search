@@ -15,10 +15,9 @@
 ## 今日热搜榜
 
 <!-- BEGIN -->
-<!-- 最后更新时间 Fri Dec 04 2026 23:25:36 GMT+0800 (China Standard Time) -->
+<!-- 最后更新时间 Sat Dec 05 2026 03:17:55 GMT+0800 (China Standard Time) -->
 
 1. [知乎数据开放平台新玩法](https://www.zhihu.com/search?q=知乎数据开放平台新玩法)
-1. [知乎小屋装扮游戏](https://www.zhihu.com/search?q=知乎小屋装扮游戏)
 1. [黄仁勋恢复英伟达总裁CEO职务](https://www.zhihu.com/search?q=黄仁勋恢复英伟达总裁CEO职务)
 1. [黄仁勋复职原因](https://www.zhihu.com/search?q=黄仁勋复职原因)
 1. [英伟达停止向东南亚出货](https://www.zhihu.com/search?q=英伟达停止向东南亚出货)
@@ -27,14 +26,7 @@
 1. [娃哈哈停产厂区空空荡荡](https://www.zhihu.com/search?q=娃哈哈停产厂区空空荡荡)
 1. [Anthropic发布格密码学相关论文](https://www.zhihu.com/search?q=Anthropic发布格密码学相关论文)
 1. [20岁中国在日男子月台推人致死被捕](https://www.zhihu.com/search?q=20岁中国在日男子月台推人致死被捕)
-1. [男篮连败换帅争议升温](https://www.zhihu.com/search?q=男篮连败换帅争议升温)
-1. [人形机器兵首次亮相](https://www.zhihu.com/search?q=人形机器兵首次亮相)
-1. [网传后会友期文吉儿镜头被删](https://www.zhihu.com/search?q=网传后会友期文吉儿镜头被删)
-1. [贵州四川多地不雅地名改名](https://www.zhihu.com/search?q=贵州四川多地不雅地名改名)
-1. [鱼在水里会口渴吗](https://www.zhihu.com/search?q=鱼在水里会口渴吗)
-1. [苹果 华为](https://www.zhihu.com/search?q=苹果 华为)
-1. [胡兵称50岁后还长高了几厘米](https://www.zhihu.com/search?q=胡兵称50岁后还长高了几厘米)
-1. [全国多地将迎大回暖](https://www.zhihu.com/search?q=全国多地将迎大回暖)
+1. [比亚迪11月销量超50万辆](https://www.zhihu.com/search?q=比亚迪11月销量超50万辆)
 
 <!-- END -->
 
