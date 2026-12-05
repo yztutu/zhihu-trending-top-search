@@ -1,11 +1,8 @@
 [
+  { "query": "华为MateX8一机难求", "display_query": "华为MateX8一机难求" },
   {
-    "query": "多家中小银行下调存款利率",
-    "display_query": "多家中小银行下调存款利率"
-  },
-  {
-    "query": "知乎数据开放平台新玩法",
-    "display_query": "知乎数据开放平台新玩法"
+    "query": "minimax发布原生多模态模型m4",
+    "display_query": "minimax发布原生多模态模型m4"
   },
   {
     "query": "黄仁勋恢复英伟达总裁CEO职务",
@@ -33,6 +30,14 @@
     "display_query": "比亚迪11月销量超50万辆"
   },
   { "query": "股神巴菲特去世", "display_query": "股神巴菲特去世" },
+  {
+    "query": "多家中小银行下调存款利率",
+    "display_query": "多家中小银行下调存款利率"
+  },
+  {
+    "query": "知乎数据开放平台新玩法",
+    "display_query": "知乎数据开放平台新玩法"
+  },
   {
     "query": "Anthropic发布格密码学相关论文",
     "display_query": "Anthropic发布格密码学相关论文"
