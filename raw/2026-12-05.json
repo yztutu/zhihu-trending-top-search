@@ -1,5 +1,9 @@
 [
   {
+    "query": "多家中小银行下调存款利率",
+    "display_query": "多家中小银行下调存款利率"
+  },
+  {
     "query": "知乎数据开放平台新玩法",
     "display_query": "知乎数据开放平台新玩法"
   },
@@ -25,16 +29,17 @@
     "display_query": "娃哈哈停产厂区空空荡荡"
   },
   {
+    "query": "比亚迪11月销量超50万辆",
+    "display_query": "比亚迪11月销量超50万辆"
+  },
+  { "query": "股神巴菲特去世", "display_query": "股神巴菲特去世" },
+  {
     "query": "Anthropic发布格密码学相关论文",
     "display_query": "Anthropic发布格密码学相关论文"
   },
   {
     "query": "20岁中国在日男子月台推人致死被捕",
     "display_query": "20岁中国在日男子月台推人致死被捕"
-  },
-  {
-    "query": "比亚迪11月销量超50万辆",
-    "display_query": "比亚迪11月销量超50万辆"
   },
   { "query": "西班牙U17 1比0爱尔兰", "display_query": "西班牙U17 1比0爱尔兰" },
   { "query": "那威糖尿病较为严重", "display_query": "那威糖尿病较为严重" }

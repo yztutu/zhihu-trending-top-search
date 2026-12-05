@@ -15,8 +15,9 @@
 ## 今日热搜榜
 
 <!-- BEGIN -->
-<!-- 最后更新时间 Sat Dec 05 2026 11:53:34 GMT+0800 (China Standard Time) -->
+<!-- 最后更新时间 Sat Dec 05 2026 18:56:10 GMT+0800 (China Standard Time) -->
 
+1. [多家中小银行下调存款利率](https://www.zhihu.com/search?q=多家中小银行下调存款利率)
 1. [知乎数据开放平台新玩法](https://www.zhihu.com/search?q=知乎数据开放平台新玩法)
 1. [黄仁勋恢复英伟达总裁CEO职务](https://www.zhihu.com/search?q=黄仁勋恢复英伟达总裁CEO职务)
 1. [黄仁勋复职原因](https://www.zhihu.com/search?q=黄仁勋复职原因)
@@ -24,9 +25,10 @@
 1. [曝RSA被OpenAI与Anthropic攻破](https://www.zhihu.com/search?q=曝RSA被OpenAI与Anthropic攻破)
 1. [娃哈哈全国至少6家工厂停工](https://www.zhihu.com/search?q=娃哈哈全国至少6家工厂停工)
 1. [娃哈哈停产厂区空空荡荡](https://www.zhihu.com/search?q=娃哈哈停产厂区空空荡荡)
+1. [比亚迪11月销量超50万辆](https://www.zhihu.com/search?q=比亚迪11月销量超50万辆)
+1. [股神巴菲特去世](https://www.zhihu.com/search?q=股神巴菲特去世)
 1. [Anthropic发布格密码学相关论文](https://www.zhihu.com/search?q=Anthropic发布格密码学相关论文)
 1. [20岁中国在日男子月台推人致死被捕](https://www.zhihu.com/search?q=20岁中国在日男子月台推人致死被捕)
-1. [比亚迪11月销量超50万辆](https://www.zhihu.com/search?q=比亚迪11月销量超50万辆)
 1. [西班牙U17 1比0爱尔兰](https://www.zhihu.com/search?q=西班牙U17 1比0爱尔兰)
 1. [那威糖尿病较为严重](https://www.zhihu.com/search?q=那威糖尿病较为严重)
 
