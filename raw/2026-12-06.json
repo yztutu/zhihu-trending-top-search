@@ -8,11 +8,6 @@
     "display_query": "知乎数据开放平台新玩法"
   },
   {
-    "query": "黄仁勋恢复英伟达总裁CEO职务",
-    "display_query": "黄仁勋恢复英伟达总裁CEO职务"
-  },
-  { "query": "黄仁勋复职原因", "display_query": "黄仁勋复职原因" },
-  {
     "query": "英伟达停止向东南亚出货",
     "display_query": "英伟达停止向东南亚出货"
   },
@@ -29,5 +24,12 @@
     "display_query": "娃哈哈停产厂区空空荡荡"
   },
   { "query": "股神巴菲特去世", "display_query": "股神巴菲特去世" },
-  { "query": "巴菲特每天喝5罐可乐", "display_query": "巴菲特每天喝5罐可乐" }
+  { "query": "巴菲特每天喝5罐可乐", "display_query": "巴菲特每天喝5罐可乐" },
+  { "query": "许飞厉娜告密门时间线", "display_query": "许飞厉娜告密门时间线" },
+  { "query": "人形机器兵首次亮相", "display_query": "人形机器兵首次亮相" },
+  {
+    "query": "黄仁勋恢复英伟达总裁CEO职务",
+    "display_query": "黄仁勋恢复英伟达总裁CEO职务"
+  },
+  { "query": "黄仁勋复职原因", "display_query": "黄仁勋复职原因" }
 ]

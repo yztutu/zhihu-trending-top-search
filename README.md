@@ -15,18 +15,20 @@
 ## 今日热搜榜
 
 <!-- BEGIN -->
-<!-- 最后更新时间 Sun Dec 06 2026 04:57:33 GMT+0800 (China Standard Time) -->
+<!-- 最后更新时间 Sun Dec 06 2026 09:47:40 GMT+0800 (China Standard Time) -->
 
 1. [多家中小银行下调存款利率](https://www.zhihu.com/search?q=多家中小银行下调存款利率)
 1. [知乎数据开放平台新玩法](https://www.zhihu.com/search?q=知乎数据开放平台新玩法)
-1. [黄仁勋恢复英伟达总裁CEO职务](https://www.zhihu.com/search?q=黄仁勋恢复英伟达总裁CEO职务)
-1. [黄仁勋复职原因](https://www.zhihu.com/search?q=黄仁勋复职原因)
 1. [英伟达停止向东南亚出货](https://www.zhihu.com/search?q=英伟达停止向东南亚出货)
 1. [曝RSA被OpenAI与Anthropic攻破](https://www.zhihu.com/search?q=曝RSA被OpenAI与Anthropic攻破)
 1. [娃哈哈全国至少6家工厂停工](https://www.zhihu.com/search?q=娃哈哈全国至少6家工厂停工)
 1. [娃哈哈停产厂区空空荡荡](https://www.zhihu.com/search?q=娃哈哈停产厂区空空荡荡)
 1. [股神巴菲特去世](https://www.zhihu.com/search?q=股神巴菲特去世)
 1. [巴菲特每天喝5罐可乐](https://www.zhihu.com/search?q=巴菲特每天喝5罐可乐)
+1. [许飞厉娜告密门时间线](https://www.zhihu.com/search?q=许飞厉娜告密门时间线)
+1. [人形机器兵首次亮相](https://www.zhihu.com/search?q=人形机器兵首次亮相)
+1. [黄仁勋恢复英伟达总裁CEO职务](https://www.zhihu.com/search?q=黄仁勋恢复英伟达总裁CEO职务)
+1. [黄仁勋复职原因](https://www.zhihu.com/search?q=黄仁勋复职原因)
 
 <!-- END -->
 
