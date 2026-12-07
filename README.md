@@ -15,9 +15,10 @@
 ## 今日热搜榜
 
 <!-- BEGIN -->
-<!-- 最后更新时间 Mon Dec 07 2026 03:23:45 GMT+0800 (China Standard Time) -->
+<!-- 最后更新时间 Mon Dec 07 2026 09:12:04 GMT+0800 (China Standard Time) -->
 
-1. [多家中小银行下调存款利率](https://www.zhihu.com/search?q=多家中小银行下调存款利率)
+1. [义务教育免试就近入学全面落地](https://www.zhihu.com/search?q=义务教育免试就近入学全面落地)
+1. [饶毅回应颜宁论文争议](https://www.zhihu.com/search?q=饶毅回应颜宁论文争议)
 1. [知乎数据开放平台新玩法](https://www.zhihu.com/search?q=知乎数据开放平台新玩法)
 1. [许飞厉娜告密门时间线](https://www.zhihu.com/search?q=许飞厉娜告密门时间线)
 1. [后会友期第八期](https://www.zhihu.com/search?q=后会友期第八期)
@@ -26,6 +27,7 @@
 1. [厉娜许飞《后会友期》中医问诊](https://www.zhihu.com/search?q=厉娜许飞《后会友期》中医问诊)
 1. [华人在纽约地铁遭殴打致死](https://www.zhihu.com/search?q=华人在纽约地铁遭殴打致死)
 1. [邮票如今转手流通困难](https://www.zhihu.com/search?q=邮票如今转手流通困难)
+1. [多家中小银行下调存款利率](https://www.zhihu.com/search?q=多家中小银行下调存款利率)
 1. [高铁商务座起步价将按百公里计](https://www.zhihu.com/search?q=高铁商务座起步价将按百公里计)
 
 <!-- END -->
