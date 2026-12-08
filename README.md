@@ -15,12 +15,13 @@
 ## 今日热搜榜
 
 <!-- BEGIN -->
-<!-- 最后更新时间 Tue Dec 08 2026 19:21:43 GMT+0800 (China Standard Time) -->
+<!-- 最后更新时间 Tue Dec 08 2026 21:28:44 GMT+0800 (China Standard Time) -->
 
 1. [知乎数据开放平台新玩法](https://www.zhihu.com/search?q=知乎数据开放平台新玩法)
 1. [20岁中国在日男子月台推人致死被捕](https://www.zhihu.com/search?q=20岁中国在日男子月台推人致死被捕)
 1. [华人在纽约地铁遭殴打致死](https://www.zhihu.com/search?q=华人在纽约地铁遭殴打致死)
 1. [福特全球召回近80万辆车](https://www.zhihu.com/search?q=福特全球召回近80万辆车)
+1. [特斯拉FSD面向中国大陆开放](https://www.zhihu.com/search?q=特斯拉FSD面向中国大陆开放)
 1. [南京「零元面馆」殷巷店暂停营业](https://www.zhihu.com/search?q=南京「零元面馆」殷巷店暂停营业)
 1. [饶毅回应颜宁论文争议](https://www.zhihu.com/search?q=饶毅回应颜宁论文争议)
 1. [福建隧道起火事故货车司机已被控制](https://www.zhihu.com/search?q=福建隧道起火事故货车司机已被控制)
