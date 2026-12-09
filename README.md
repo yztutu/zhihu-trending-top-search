@@ -15,7 +15,7 @@
 ## 今日热搜榜
 
 <!-- BEGIN -->
-<!-- 最后更新时间 Wed Dec 09 2026 20:57:09 GMT+0800 (China Standard Time) -->
+<!-- 最后更新时间 Thu Dec 10 2026 06:46:49 GMT+0800 (China Standard Time) -->
 
 1. [多地上调最低工资标准](https://www.zhihu.com/search?q=多地上调最低工资标准)
 1. [云初令](https://www.zhihu.com/search?q=云初令)
@@ -27,10 +27,6 @@
 1. [福特全球召回近80万辆车](https://www.zhihu.com/search?q=福特全球召回近80万辆车)
 1. [特斯拉FSD面向中国大陆开放](https://www.zhihu.com/search?q=特斯拉FSD面向中国大陆开放)
 1. [小林制药毒保健品已致数百人死亡](https://www.zhihu.com/search?q=小林制药毒保健品已致数百人死亡)
-1. [南京「零元面馆」殷巷店暂停营业](https://www.zhihu.com/search?q=南京「零元面馆」殷巷店暂停营业)
-1. [饶毅回应颜宁论文争议](https://www.zhihu.com/search?q=饶毅回应颜宁论文争议)
-1. [福建隧道起火事故货车司机已被控制](https://www.zhihu.com/search?q=福建隧道起火事故货车司机已被控制)
-1. [VOGUE挂人编辑被停职](https://www.zhihu.com/search?q=VOGUE挂人编辑被停职)
 
 <!-- END -->
 
