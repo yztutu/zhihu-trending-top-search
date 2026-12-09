@@ -15,7 +15,7 @@
 ## 今日热搜榜
 
 <!-- BEGIN -->
-<!-- 最后更新时间 Wed Dec 09 2026 06:39:50 GMT+0800 (China Standard Time) -->
+<!-- 最后更新时间 Wed Dec 09 2026 08:51:08 GMT+0800 (China Standard Time) -->
 
 1. [知乎数据开放平台新玩法](https://www.zhihu.com/search?q=知乎数据开放平台新玩法)
 1. [20岁中国在日男子月台推人致死被捕](https://www.zhihu.com/search?q=20岁中国在日男子月台推人致死被捕)
