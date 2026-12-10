@@ -15,24 +15,18 @@
 ## 今日热搜榜
 
 <!-- BEGIN -->
-<!-- 最后更新时间 Thu Dec 10 2026 18:53:30 GMT+0800 (China Standard Time) -->
+<!-- 最后更新时间 Fri Dec 11 2026 03:55:12 GMT+0800 (China Standard Time) -->
 
 1. [美联储宣布加息25个基点](https://www.zhihu.com/search?q=美联储宣布加息25个基点)
 1. [知乎数据开放平台新玩法](https://www.zhihu.com/search?q=知乎数据开放平台新玩法)
 1. [国考考生吐槽申论材料像AI](https://www.zhihu.com/search?q=国考考生吐槽申论材料像AI)
 1. [华人在纽约地铁遭殴打致死](https://www.zhihu.com/search?q=华人在纽约地铁遭殴打致死)
 1. [特斯拉FSD面向中国大陆开放](https://www.zhihu.com/search?q=特斯拉FSD面向中国大陆开放)
-1. [小林制药毒保健品已致数百人死亡](https://www.zhihu.com/search?q=小林制药毒保健品已致数百人死亡)
-1. [南京「零元面馆」殷巷店暂停营业](https://www.zhihu.com/search?q=南京「零元面馆」殷巷店暂停营业)
 1. [饶毅回应颜宁论文争议](https://www.zhihu.com/search?q=饶毅回应颜宁论文争议)
-1. [福建隧道起火事故货车司机已被控制](https://www.zhihu.com/search?q=福建隧道起火事故货车司机已被控制)
 1. [VOGUE挂人编辑被停职](https://www.zhihu.com/search?q=VOGUE挂人编辑被停职)
-1. [20岁中国在日男子月台推人致死被捕](https://www.zhihu.com/search?q=20岁中国在日男子月台推人致死被捕)
-1. [福特全球召回近80万辆车](https://www.zhihu.com/search?q=福特全球召回近80万辆车)
-1. [多地上调最低工资标准](https://www.zhihu.com/search?q=多地上调最低工资标准)
-1. [云初令](https://www.zhihu.com/search?q=云初令)
-1. [现在就出发](https://www.zhihu.com/search?q=现在就出发)
-1. [主持人那威去世](https://www.zhihu.com/search?q=主持人那威去世)
+1. [福鼎隧道着火事故遇难者均在同一大巴上](https://www.zhihu.com/search?q=福鼎隧道着火事故遇难者均在同一大巴上)
+1. [沈海高速隧道事故5人被控制](https://www.zhihu.com/search?q=沈海高速隧道事故5人被控制)
+1. [检方为华人厨师遭美未成年殴打致死发声](https://www.zhihu.com/search?q=检方为华人厨师遭美未成年殴打致死发声)
 
 <!-- END -->
 
