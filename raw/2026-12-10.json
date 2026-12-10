@@ -12,16 +12,8 @@
     "display_query": "国考考生吐槽申论材料像AI"
   },
   {
-    "query": "20岁中国在日男子月台推人致死被捕",
-    "display_query": "20岁中国在日男子月台推人致死被捕"
-  },
-  {
     "query": "华人在纽约地铁遭殴打致死",
     "display_query": "华人在纽约地铁遭殴打致死"
-  },
-  {
-    "query": "福特全球召回近80万辆车",
-    "display_query": "福特全球召回近80万辆车"
   },
   {
     "query": "特斯拉FSD面向中国大陆开放",
@@ -36,6 +28,19 @@
     "display_query": "南京「零元面馆」殷巷店暂停营业"
   },
   { "query": "饶毅回应颜宁论文争议", "display_query": "饶毅回应颜宁论文争议" },
+  {
+    "query": "福建隧道起火事故货车司机已被控制",
+    "display_query": "福建隧道起火事故货车司机已被控制"
+  },
+  { "query": "VOGUE挂人编辑被停职", "display_query": "VOGUE挂人编辑被停职" },
+  {
+    "query": "20岁中国在日男子月台推人致死被捕",
+    "display_query": "20岁中国在日男子月台推人致死被捕"
+  },
+  {
+    "query": "福特全球召回近80万辆车",
+    "display_query": "福特全球召回近80万辆车"
+  },
   { "query": "多地上调最低工资标准", "display_query": "多地上调最低工资标准" },
   { "query": "云初令", "display_query": "云初令" },
   { "query": "现在就出发", "display_query": "现在就出发" },
