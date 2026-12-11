@@ -1,12 +1,23 @@
 [
+  { "query": "虞书欣演技", "display_query": "虞书欣演技" },
   {
-    "query": "媒体谈房地产政策三个误区",
-    "display_query": "媒体谈房地产政策三个误区"
+    "query": "适当提高退休人员基本养老金",
+    "display_query": "适当提高退休人员基本养老金"
+  },
+  {
+    "query": "美联储宣布加息25个基点",
+    "display_query": "美联储宣布加息25个基点"
+  },
+  { "query": "CPI", "display_query": "CPI" },
+  {
+    "query": "知乎数据开放平台新玩法",
+    "display_query": "知乎数据开放平台新玩法"
   },
   {
     "query": "国考考生吐槽申论材料像AI",
     "display_query": "国考考生吐槽申论材料像AI"
   },
+  { "query": "巴菲特每天喝5罐可乐", "display_query": "巴菲特每天喝5罐可乐" },
   {
     "query": "华人在纽约地铁遭殴打致死",
     "display_query": "华人在纽约地铁遭殴打致死"
@@ -16,6 +27,10 @@
     "display_query": "特斯拉FSD面向中国大陆开放"
   },
   { "query": "饶毅回应颜宁论文争议", "display_query": "饶毅回应颜宁论文争议" },
+  {
+    "query": "媒体谈房地产政策三个误区",
+    "display_query": "媒体谈房地产政策三个误区"
+  },
   { "query": "VOGUE挂人编辑被停职", "display_query": "VOGUE挂人编辑被停职" },
   {
     "query": "福鼎隧道着火事故遇难者均在同一大巴上",
@@ -29,13 +44,5 @@
     "query": "检方为华人厨师遭美未成年殴打致死发声",
     "display_query": "检方为华人厨师遭美未成年殴打致死发声"
   },
-  { "query": "VOGUE编辑挂求职邮件", "display_query": "VOGUE编辑挂求职邮件" },
-  {
-    "query": "美联储宣布加息25个基点",
-    "display_query": "美联储宣布加息25个基点"
-  },
-  {
-    "query": "知乎数据开放平台新玩法",
-    "display_query": "知乎数据开放平台新玩法"
-  }
+  { "query": "VOGUE编辑挂求职邮件", "display_query": "VOGUE编辑挂求职邮件" }
 ]
